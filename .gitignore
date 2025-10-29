@@ -1,0 +1,11 @@
+# This single line ignores /frontend/.env AND /backend/.env
+.env
+
+# This ignores /frontend/node_modules/ AND /backend/node_modules/
+node_modules/
+
+# Other common ignores
+.DS_Store
+build/
+dist/
+*.log
